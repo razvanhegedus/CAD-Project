@@ -12,11 +12,11 @@ Discrete-event simulation of an LTE MAC downlink Physical Resource Block (PRB) s
 
 ## Implemented Scheduling Algorithms (`Scheduler.cc`)
 1. **`FIXED`:** Non-work-conserving static split ($B / K = 3$ PRBs/user regardless of queue occupancy).
-2. **`RR` (Round Robin):** Work-conserving per-PRB auction maximizing waiting time $t_{\text{now}} - t_{\text{last\_served}}[i]$.
-3. **`WRR` (Weighted Round Robin):** Per-PRB auction weighted by priority class $(t_{\text{now}} - t_{\text{last\_served}}[i]) \cdot W[i]$.
+2. **`RR` (Round Robin):** Work-conserving per-PRB auction maximizing waiting time $t_{\text{now}} - t_{\text{last-served}}[i]$.
+3. **`WRR` (Weighted Round Robin):** Per-PRB auction weighted by priority class $(t_{\text{now}} - t_{\text{last-served}}[i]) \cdot W[i]$.
 4. **`LQ` (Longest Queue):** Per-PRB auction prioritizing weighted backlog $q[i] \cdot W[i]$.
 5. **`OS` (Opportunistic Scheduling):** Per-PRB auction maximizing instantaneous radio link quality $r[i]$.
-6. **`PF` (Proportional Fair):** Per-PRB auction balancing waiting time, priority weight, and channel quality $(t_{\text{now}} - t_{\text{last\_served}}[i]) \cdot W[i] \cdot r[i]$.
+6. **`PF` (Proportional Fair):** Per-PRB auction balancing waiting time, priority weight, and channel quality $(t_{\text{now}} - t_{\text{last-served}}[i]) \cdot W[i] \cdot r[i]$.
 
 ## Build & Run
 ```bash
