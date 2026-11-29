@@ -1,0 +1,31 @@
+# OMNeT++ compiled binaries & build artifacts
+out/
+Makefile
+*.exe
+*.o
+*.d
+*.a
+*.so
+*.dll
+*.dylib
+
+# Eclipse / OMNeT++ IDE metadata
+.metadata/
+.settings/
+.cproject
+.project
+*.anf
+
+# Raw simulation logs (keep aggregated CSV & PNG charts)
+results/*.sca
+results/*.vec
+results/*.vci
+results/*.elog
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/.oppbuildspec
+.pydevproject
+.qtenvrc
